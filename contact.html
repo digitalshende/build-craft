@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+        .contact-info{
+font-size:18px;
+line-height:2;
+}
+
+.contact-info i{
+color:#f97316;
+margin-right:10px;
+}
+
+.contact-info a{
+text-decoration:none;
+color:#333;
+}
+    </style>
+</head>
+<body>
+
+   <header>
+    <section id="navbar">
+    <nav>
+   <div class="logo">BuildCraft</div>
+   <!--toggle menu button-->
+   <span class="menubtn" onclick="openNav()">&#9776;</span>
+
+   <div class="navLinks">
+    <ul>
+        <li><a href="index.html">Home</a> </li>
+        <li><a href="About us.html">About</a> </li>
+        <li><a href="Gallery.html">Gallery</a> </li>
+        <li><a href="Builder.html">Builders</a> </li>
+        <li><a href="contact.html">Contact</a> </li>
+        <li><a href="Firebase admin 2/admin.html">Admin</a> </li>
+       <li><a href="Login.html" class="login-btn">Login</a></li>
+    </ul>
+   </div>
+   </nav>
+
+   <!--responsive side navbar-->
+   <div class="sideNav" id="sidenav">
+    <a href="#" class="closeBtn" onClick="closeNav()">&#10006;</a>
+    <a href="index.html">Home</a>
+        <a href="About us.html">About</a> 
+        <a href="Gallery.html">Gallery</a> 
+        <a href="Builder.html">Builders</a> 
+        <a href="contact.html">Contact</a> 
+        <a href="Firebase admin 2/admin.html">Admin</a> 
+        <a href="Login.html" class="login-btn">Login</a>
+   </div>
+ </header>
+
+    <div class="contact-info">
+
+<h3>Contact Information</h3>
+
+<p>
+<i class="fa fa-phone"></i>
+<a href="tel:+918767085880">+91 8767085880</a>
+</p>
+
+<p>
+<i class="fa fa-envelope"></i>
+<a href="mailto:Buildcraft009@gmail.com">Buildcraft009@gmail.com</a>
+</p>
+</div>
+
+<div class="container">
+    <h1 class="brand"><span>BuildCraft</span> Connect Builder's</h1>
+
+    <div class="wrapper">
+          <div class="company-info">
+        <h3> Connect Builder's</h3>
+        <ul>
+          <li><i class="fa fa-envelope"></i> buildcraft009@gmail.com</li>
+          <li><i class="fa fa-phone"></i> 8767085880</li>
+          <li><i class="fa fa-globe"></i> www.buildcraft.com</li>
+        </ul>
+      </div>
+
+           <div class="contact">
+        <h3>Connect With Us</h3>
+
+        <div class="alert">Your message has been sent</div>
+
+        <form id="contactForm">
+          <p>
+            <label>Name</label>
+            <input type="text" name="name" id="name" required>
+          </p>
+
+          <p>
+            <label>Work Type</label>
+            <input type="text" name="company" id="company">
+          </p>
+
+          <p>
+            <label>Email Address</label>
+            <input type="email" name="email" id="email" required>
+          </p>
+
+          <p>
+            <label>Phone Number</label>
+            <input type="text" name="phone" id="phone">
+          </p>
+
+          <p class="full">
+            <label>Message</label>
+            <textarea name="message" rows="5" id="message"></textarea>
+          </p>
+
+          <p class="full">
+            <button type="submit">Submit</button>
+          </p>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="content">
+        <div class="top">
+          <div class="logo-details">
+            <img src="Images/BuildCraft Logo.png">
+            <span class="logo_name">BuildCraft</span>
+          </div>
+          <div class="media-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i> </a>
+            <a href="#"><i class="fab fa-twitter"></i> </a>
+            <a href="#"><i class="fab fa-instagram"></i> </a>
+            <a href="#"><i class="fab fa-linkedin-in"></i> </a>
+            <a href="#"><i class="fab fa-youtube"></i> </a>
+          </div>
+        </div>
+        <div class="link-boxes">
+            <ul class="box">
+                <li class="link-name">Company</li>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="About us.html">About us</a></li>
+                <li><a href="Gallery.html">Gallery</a></li>
+                <li><a href="Builder.html">Builders</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        
+            <ul class="box">
+                <li class="link-name">Services</li>
+                <li><a href="Gallery.html">Residential Construction</a></li>
+                <li><a href="Gallery.html">Commercial Projects</a></li>
+                <li><a href="Gallery.html">Renovation & Remodeling</a></li>
+                <li><a href="Gallery.html">Design & Planning</a></li>
+            </ul>
+            <ul class="box input-box">
+                <li class="link-name">Subscribe</li>
+                <li><input type="text" placeholder="Enter your email"> </li>
+                <li><input type="button" placeholder="Subscribe"> </li>
+            </ul>
+        </div>
+    </div>
+    <div class="bottom-details">
+        <div class="bottom-text">
+            <span class="copyright_text">Copyright. &#169; 2026 <a href="#">BuildCraft. </a> All rights reserved </span>
+            <span class="policy_terms">
+                <a href="#">Privacy policy</a>
+                <a href="#">Trems & condition</a>
+            </span>
+        </div>
+    </div>
+ </footer>
+
+    <script src="https://www.gstatic.com/firebasejs/4.3.0/firebase.js"></script>
+  <script src="main.js"></script>
+
+</body>
+</html>

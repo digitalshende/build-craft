@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"> 
+    <title>BuildCraft</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <section id="navbar">
+    <nav>
+   <div class="logo">BuildCraft</div>
+   <!--toggle menu button-->
+   <span class="menubtn" onclick="openNav()">&#9776;</span>
+
+   <div class="navLinks">
+    <ul>
+        <li><a href="index.html">Home</a> </li>
+        <li><a href="About us.html">About</a> </li>
+        <li><a href="Gallery.html">Gallery</a> </li>
+        <li><a href="Builder.html">Builders</a> </li>
+        <li><a href="contact.html">Contact</a> </li>
+        <li><a href="Firebase admin 2/admin.html">Admin</a> </li>
+       <li><a href="Login.html" class="login-btn">Login</a></li>
+    </ul>
+   </div>
+   </nav>
+
+   <!--responsive side navbar-->
+   <div class="sideNav" id="sidenav">
+    <a href="#" class="closeBtn" onClick="closeNav()">&#10006;</a>
+    <a href="index.html">Home</a>
+        <a href="About us.html">About</a> 
+        <a href="Gallery.html">Gallery</a> 
+        <a href="Builder.html">Builders</a> 
+        <a href="contact.html">Contact</a> 
+        <a href="Firebase admin 2/admin.html">Admin</a> 
+        <a href="Login.html" class="login-btn">Login</a>
+   </div>
+ </header>
+   <!--Header content with banner image-->
+   <div class="row">
+    <div class="column1">
+        <img src="Images/House Img.webp" width="600px">
+        </div>
+        <div class="column2">
+            <h1>Find the Right Builder for Your Dream Project</h1>
+           <p>We connect you with verified and experienced builders 
+            based on your requirements, location, and budget.</p>
+        <button>Get Matched Now</button>
+        </div>
+        </div>
+    </section>
+
+    <section id="requirement">
+        <div class="requirement-container">
+        <h2>Tell us about your project</h2>
+        <p>Tell us requirements and we will connect with the right builder.</p>
+           <form class="requirement-form">
+              <div class="form-group">
+                <select>
+                    <option>Select project type</option>
+                    <option>Residential</option>
+                    <option>Commercial</option>
+                    <option>Renovation</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <input type="text" placeholder="Enter Your Location">
+              </div>
+
+              <div class="form-group">
+                <input type="text" placeholder="Your Budget Range">
+              </div>
+            
+             <a href="Builder.html" class="hero-button">Get Matched</a>
+           </form>
+    </div>
+    </section>
+
+    <section id="services">
+    <div class="services-container">
+
+        <h2>Our Services</h2>
+        <p class="services-subtext">
+            We connect you with experts across different construction needs.
+        </p>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+                <i class="fa fa-home"></i>
+                <h3>Residential Construction</h3>
+                <p>Find trusted builders for villas, apartments, and homes.</p>
+            </div>
+
+            <div class="service-card">
+                <i class="fa fa-building"></i>
+                <h3>Commercial Projects</h3>
+                <p>Connect with experts for offices, retail spaces, and complexes.</p>
+            </div>
+
+            <div class="service-card">
+                <i class="fa fa-wrench"></i>
+                <h3>Renovation & Remodeling</h3>
+                <p>Upgrade your existing space with skilled professionals.</p>
+            </div>
+            <div class="service-card">
+                <i class="fa fa-pencil"></i>
+                <h3>Design & Planning</h3>
+                <p>Architectural planning and consultation services.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<section id="feature">
+
+    <div class="card-container">
+
+        <div class="card">
+            <div class="content">
+                <h2>Verified Builders</h2>
+                <p>
+                    All professionals are background-checked to ensure 
+                    reliability and quality construction services.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="content">
+                <h2>Transparent Pricing</h2>
+                <p>
+                    No hidden costs. Clear quotations and proper 
+                    budget planning for your dream project.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="content">
+                <h2>On-Time Delivery</h2>
+                <p>
+                    We connect you with builders who respect 
+                    deadlines and complete projects efficiently.
+                </p>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="content">
+                <h2>Dedicated Support</h2>
+                <p>
+                    Our support team ensures smooth communication 
+                    throughout your construction journey.
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<section id="footer">
+<footer>
+    <div class="content">
+        <div class="top">
+          <div class="logo-details">
+            <img src="Images/BuildCraft Logo.png">
+            <span class="logo_name">BuildCraft</span>
+          </div>
+          <div class="media-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i> </a>
+            <a href="#"><i class="fab fa-twitter"></i> </a>
+            <a href="#"><i class="fab fa-instagram"></i> </a>
+            <a href="#"><i class="fab fa-linkedin-in"></i> </a>
+            <a href="#"><i class="fab fa-youtube"></i> </a>
+          </div>
+        </div>
+        <div class="link-boxes">
+            <ul class="box">
+                <li class="link_name">Company</li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Builders</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        
+            <ul class="box">
+                <li class="link_name">Services</li>
+                <li><a href="#">Residential Construction</a></li>
+                <li><a href="#">Commercial Projects</a></li>
+                <li><a href="#">Renovation & Remodeling</a></li>
+                <li><a href="#">Design & Planning</a></li>
+            </ul>
+            <ul class="box input-box">
+                <li class="link_name">Subscribe</li>
+                <li><input type="text" placeholder="Enter your email"> </li>
+                <li><input type="button" placeholder="Subscribe"> </li>
+            </ul>
+        </div>
+    </div>
+    <div class="bottom-details">
+        <div class="bottom-text">
+            <span class="copyright_text">Copyright. &#169; 2026 <a href="#">BuildCraft. </a> All rights reserved </span>
+            <span class="policy_terms">
+                <a href="#">Privacy policy</a>
+                <a href="#">Trems & condition</a>
+            </span>
+        </div>
+    </div>
+ </footer>
+ </section>
+    <script src="script.js"></script>
+</body>
+</html>
